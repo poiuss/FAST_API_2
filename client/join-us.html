@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>회원가입</title>
+</head>
+<body>
+  <h1>회원가입</h1>
+
+  <form method="post" action="/join">
+    <div>
+      <label>이름</label>
+      <input type="text" name="name" required />
+    </div>
+
+    <div>
+      <label>주소</label>
+      <input type="text" name="address" required />
+    </div>
+
+    <div>
+      <label>전화번호</label>
+      <input type="tel" name="phone" required />
+    </div>
+
+    <div>
+      <label>이메일</label>
+      <input type="email" name="email" required />
+    </div>
+
+    <div>
+      <label>나이</label>
+      <input type="number" name="age" min="0" required />
+    </div>
+
+    <div>
+      <label>성별</label>
+      <select name="gender" required>
+        <option value="">선택</option>
+        <option value="F">여</option>
+        <option value="M">남</option>
+        <option value="N">선택안함</option>
+      </select>
+    </div>
+
+    <button type="submit">제출</button>
+  </form>
+</body>
+</html>
